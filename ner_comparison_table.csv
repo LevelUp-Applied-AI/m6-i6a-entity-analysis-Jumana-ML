@@ -1,0 +1,5 @@
+Language,Model,Total_Entities,Avg_Entity_Density,Sample_Entities
+ar,HF_XLMR,64,6.881720430107527,"[('الهيئة الحكومية الدولية المعنية بتغير المناخ', 'ORG')]"
+ar,spaCy_XX,20,2.1505376344086025,"[('وأكد التقرير', 'PERSON')]"
+en,HF_XLMR,93,7.616707616707617,"[('Antonio Guterres', 'PERSON'), ('COP', 'ORG')]"
+en,spaCy_XX,93,7.616707616707617,"[('IPCC', 'MISC'), ('Sixth Assessment Report', 'MISC'), ('Celsius', 'PERSON')]"
